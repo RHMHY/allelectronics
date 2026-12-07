@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="All Electronics - Your One-Stop Electronics Store in Sri Vijaya Puram, Andaman and Nicobar Islands. Mobile phones, TVs, gadgets, home appliances and more." />
+
+  <title>My Website</title>
+
+  <link rel="icon" type="image/png" href="img/1.png" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     LIGHTBOX (fixed overlay, outside all sections)
+     ============================================================ -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <!-- To add new images to gallery, you never need to edit this -->
+  <button id="lightbox-close" class="lightbox-close" aria-label="Close">&times;</button>
+  <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+</div>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header id="navbar">
+  <div class="nav-inner">
+
+    <!-- ── Logo ── -->
+    <!-- To change logo text: edit below. Replace icon emoji as needed. -->
+    <a href="#hero" class="nav-logo">
+      <div class="logo-text">All <span>Electronics</span></div>
+    </a>
+
+    <!-- ── Desktop Nav Links ── -->
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#hero">Home</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ── Mobile Hamburger ── -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div><!-- /nav-inner -->
+</header>
+
+<!-- ── Mobile Navigation Drawer ── -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+  <a href="#hero">Home</a>
+  <a href="#products">Products</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#services">Services</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section id="hero">
+
+  <!-- Decorative backgrounds -->
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="hero-orb"     aria-hidden="true"></div>
+
+  <div class="hero-inner container">
+
+    <!-- ── Left: Text Content ── -->
+    <div class="hero-content">
+
+      <div class="hero-badge">
+        <span class="dot"></span> Now Open in Sri Vijaya Puram
+      </div>
+
+      <!-- EDIT TAGLINE HERE -->
+      <h1 class="hero-title">
+        Your One-Stop<br>
+        <span class="line2">Electronics</span><br>
+        Store
+      </h1>
+
+      <!-- EDIT SUBTEXT HERE -->
+      <p class="hero-sub">
+        Premium mobile phones, smart TVs, gadgets, home appliances and accessories —
+        all under one roof at unbeatable prices in the Andaman Islands.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">🛍 Shop Now</a>
+        <a href="#gallery"  class="btn btn-outline">📷 View Gallery</a>
+      </div>
+
+      <!-- Stats — edit numbers as needed -->
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">Products</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Years Open</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5K+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+      </div>
+
+    </div><!-- /hero-content -->
+
+    <!-- ── Right: Hero Image ── -->
+    <div class="hero-visual">
+      <div class="hero-img-wrapper">
+        <!--
+          HERO IMAGE — replace src with your shop/products photo.
+          Recommended size: 800×600px or similar landscape ratio.
+          Place image in: /images/hero-banner.jpg
+        -->
+        <img
+          src="img/1.png"
+          alt="All Electronics store banner"
+          loading="eager"
+        />
+      </div>
+
+      <!-- Floating info tags on image -->
+      <div class="hero-tag hero-tag-1">
+        <span class="dot">📍</span> Aberdeen Bazar, Andaman
+      </div>
+      <div class="hero-tag hero-tag-2">
+        <span class="dot">📞</span> 99324 89530
+      </div>
+    </div>
+
+  </div><!-- /hero-inner -->
+</section>
+
+
+<!-- ============================================================
+     ABOUT SECTION
+     ============================================================ -->
+<section id="about">
+  <div class="container">
+    <div class="about-inner">
+
+      <!-- ── Left: Shop Image ── -->
+      <div class="about-img-wrap reveal-left">
+        <!--
+          ABOUT IMAGE — replace src with your shop/storefront photo.
+          Recommended size: 600×480px
+          Place image in: /images/about-shop.jpg
+        -->
+        <img
+          src="img/2.jpg"
+          alt="All Electronics shop front"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- ── Right: Text + Features ── -->
+      <div class="about-text reveal-right">
+        <span class="section-label">Who We Are</span>
+        <h2 class="section-title">Trusted <span>Electronics</span><br>Retailer</h2>
+
+        <!-- EDIT ABOUT DESCRIPTION HERE -->
+        <p>
+          All Electronics is Sri Vijaya Puram's most trusted destination for consumer
+          electronics. Located at J J Building, Aberdeen Bazar, Mohanpura, we've been
+          serving the Andaman & Nicobar Islands community with genuine products,
+          honest pricing, and exceptional after-sales support since 2015.
+        </p>
+
+        <!-- Feature highlights — easy to add/remove items below -->
+        <div class="about-features">
+
+          <div class="feature-item">
+            <div class="feature-icon">😊</div>
+            <div>
+              <h4>Friendly & Knowledgeable Staff</h4>
+              <p>Our team is always ready to help you find the perfect product.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">💰</div>
+            <div>
+              <h4>Affordable Prices</h4>
+              <p>Best prices in the Andaman Islands with no hidden charges.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">📦</div>
+            <div>
+              <h4>Wide Variety of Electronics</h4>
+              <p>Phones, TVs, gadgets, home appliances, accessories and gifts.</p>
+            </div>
+          </div>
+
+        </div><!-- /about-features -->
+      </div>
+
+    </div><!-- /about-inner -->
+  </div><!-- /container -->
+</section>
+
+
+<!-- ============================================================
+     SERVICES SECTION
+     ============================================================ -->
+<section id="services">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Our <span>Services</span></h2>
+    </div>
+
+    <!--
+      SERVICES GRID
+      To add a new service: copy one .service-card block and paste it.
+      Change the icon (emoji), heading, and description.
+      Optionally replace the icon wrap with an <img class="service-img"> tag.
+    -->
+    <div class="services-grid">
+
+      <!-- Service 1 — Repair -->
+      <div class="service-card reveal" data-delay="0">
+        <div class="service-icon-wrap">🔧</div>
+        <h3>Repair & Servicing</h3>
+        <p>Expert repair for mobile phones, laptops, TVs and all home electronics. Fast turnaround.</p>
+      </div>
+
+      <!-- Service 2 — Installation -->
+      <div class="service-card reveal" data-delay="80">
+        <div class="service-icon-wrap">🔌</div>
+        <h3>Installation</h3>
+        <p>Professional setup and installation of ACs, TVs, home theatre systems and appliances.</p>
+      </div>
+
+      <!-- Service 3 — Home Delivery -->
+      <div class="service-card reveal" data-delay="160">
+        <div class="service-icon-wrap">🚚</div>
+        <h3>Home Delivery</h3>
+        <p>Fast and safe delivery across Sri Vijaya Puram and nearby areas in the Andamans.</p>
+      </div>
+
+      <!-- Service 4 — Warranty -->
+      <div class="service-card reveal" data-delay="240">
+        <div class="service-icon-wrap">🛡️</div>
+        <h3>Warranty Support</h3>
+        <p>Authorised warranty assistance for all major brands sold in our store.</p>
+      </div>
+
+      <!-- Service 5 — Gift Wrapping -->
+      <div class="service-card reveal" data-delay="320">
+        <div class="service-icon-wrap">🎁</div>
+        <h3>Gift Wrapping</h3>
+        <p>Complimentary gift wrapping for all purchases, perfect for birthdays and special occasions.</p>
+      </div>
+
+      <!-- Service 6 — Accessories -->
+      <div class="service-card reveal" data-delay="400">
+        <div class="service-icon-wrap">🎧</div>
+        <h3>Accessories & Parts</h3>
+        <p>Wide range of genuine chargers, cables, cases, earphones and spare parts.</p>
+      </div>
+
+    </div><!-- /services-grid -->
+  </div>
+</section>
+
+
+<!-- ============================================================
+     GALLERY SECTION
+     ============================================================ -->
+<section id="gallery">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="section-label">Browse Our Collection</span>
+      <h2 class="section-title">Product <span>Gallery</span></h2>
+    </div>
+
+    <!-- ── Category Tabs ── -->
+    <!-- To add a new category: add a tab button + matching gallery-panel below -->
+    <div class="gallery-tabs" role="tablist">
+      <button class="gallery-tab active" data-cat="phones"     role="tab">📱 Phones</button>
+      <button class="gallery-tab"        data-cat="gifts"      role="tab">🎁 Gift Items</button>
+      <button class="gallery-tab"        data-cat="keychain"   role="tab">🔑 Keychains</button>
+      <button class="gallery-tab"        data-cat="tv"         role="tab">📺 TV</button>
+      <button class="gallery-tab"        data-cat="gadgets"    role="tab">🎮 Gadgets</button>
+      <button class="gallery-tab"        data-cat="appliances" role="tab">🏠 Home Appliances</button>
+    </div>
+
+    <!--
+      ═══════════════════════════════════════════════
+      HOW TO ADD / REMOVE GALLERY IMAGES:
+
+      1. Place your image in the /images/ folder.
+      2. Copy a <div class="gallery-item"> block.
+      3. Change data-src to your image path, e.g.:
+           data-src="images/phones/iphone15.jpg"
+      4. Change data-alt to a short description.
+      5. Change the <img src="..."> to the same path.
+
+      To remove: just delete the entire gallery-item div.
+      ═══════════════════════════════════════════════
+    -->
+
+    <!-- ── PHONES ── -->
+    <div class="gallery-panel active" data-cat="phones" role="tabpanel">
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80" data-alt="Smartphones">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=75" alt="Smartphones" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=800&q=80" data-alt="iPhone">
+        <img src="https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=400&q=75" alt="iPhone" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800&q=80" data-alt="Android phone">
+        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400&q=75" alt="Android phone" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <!-- ADD MORE PHONE IMAGES HERE — copy the block above -->
+      <!-- Example:
+      <div class="gallery-item" data-src="images/phones/samsung-s24.jpg" data-alt="Samsung S24">
+        <img src="images/phones/samsung-s24.jpg" alt="Samsung S24" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+      -->
+
+    </div><!-- /phones panel -->
+
+    <!-- ── GIFT ITEMS ── -->
+    <div class="gallery-panel" data-cat="gifts" role="tabpanel">
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=800&q=80" data-alt="Gift items">
+        <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=400&q=75" alt="Gift items" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=800&q=80" data-alt="Electronic gift box">
+        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400&q=75" alt="Electronic gift box" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=800&q=80" data-alt="Gift set">
+        <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=400&q=75" alt="Gift set" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+    </div><!-- /gifts panel -->
+
+    <!-- ── KEYCHAINS ── -->
+    <div class="gallery-panel" data-cat="keychain" role="tabpanel">
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" data-alt="Keychains">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=75" alt="Keychains" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1618492584568-a5765bee30bb?w=800&q=80" data-alt="Keychain collection">
+        <img src="https://images.unsplash.com/photo-1618492584568-a5765bee30bb?w=400&q=75" alt="Keychain collection" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <!-- ADD MORE KEYCHAINS HERE -->
+
+    </div><!-- /keychain panel -->
+
+    <!-- ── TV ── -->
+    <div class="gallery-panel" data-cat="tv" role="tabpanel">
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1593359677879-a4bb92f829e1?w=800&q=80" data-alt="Smart TV">
+        <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829e1?w=400&q=75" alt="Smart TV" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80" data-alt="4K Television">
+        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&q=75" alt="4K Television" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1619043793527-89958a2f96b5?w=800&q=80" data-alt="LED TV">
+        <img src="https://images.unsplash.com/photo-1619043793527-89958a2f96b5?w=400&q=75" alt="LED TV" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+    </div><!-- /tv panel -->
+
+    <!-- ── GADGETS ── -->
+    <div class="gallery-panel" data-cat="gadgets" role="tabpanel">
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80" data-alt="Headphones">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=75" alt="Headphones" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80" data-alt="Smartwatch">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=75" alt="Smartwatch" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=80" data-alt="Sunglasses gadget">
+        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&q=75" alt="Sunglasses gadget" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1606741965429-4c14e83b0c39?w=800&q=80" data-alt="Earbuds">
+        <img src="https://images.unsplash.com/photo-1606741965429-4c14e83b0c39?w=400&q=75" alt="Earbuds" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+    </div><!-- /gadgets panel -->
+
+    <!-- ── HOME APPLIANCES ── -->
+    <div class="gallery-panel" data-cat="appliances" role="tabpanel">
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" data-alt="Kitchen appliances">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=75" alt="Kitchen appliances" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=800&q=80" data-alt="Washing machine">
+        <img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=400&q=75" alt="Washing machine" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+      <div class="gallery-item" data-src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&q=80" data-alt="Refrigerator">
+        <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&q=75" alt="Refrigerator" loading="lazy" />
+        <div class="overlay">🔍</div>
+      </div>
+
+    </div><!-- /appliances panel -->
+
+  </div><!-- /container -->
+</section>
+
+
+<!-- ============================================================
+     PRODUCTS SECTION
+     ============================================================ -->
+<section id="products">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="section-label">What We Sell</span>
+      <h2 class="section-title">Our <span>Products</span></h2>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="product-tabs">
+      <button class="product-tab active" data-filter="all">All</button>
+      <button class="product-tab" data-filter="mobile">📱 Mobile</button>
+      <button class="product-tab" data-filter="tv">📺 TV</button>
+      <button class="product-tab" data-filter="gadgets">🎮 Gadgets</button>
+      <button class="product-tab" data-filter="appliances">🏠 Appliances</button>
+    </div>
+
+    <!--
+      ═══════════════════════════════════════════
+      HOW TO ADD A PRODUCT:
+      1. Copy one .product-card block below.
+      2. Change data-cat to the category filter:
+         mobile | tv | gadgets | appliances
+      3. Change the image src (place in /images/).
+      4. Edit the product name and price.
+
+      HOW TO REMOVE A PRODUCT:
+      Delete the entire .product-card block.
+      ═══════════════════════════════════════════
+    -->
+    <div class="products-grid">
+
+      <!-- ── MOBILES ── -->
+      <div class="product-card reveal" data-cat="mobile" data-delay="0">
+        <div class="product-img-wrap">
+          <!-- Replace with your product image: images/products/iphone15.jpg -->
+          <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400&q=75" alt="iPhone 15" loading="lazy" />
+          <span class="product-badge">Mobile</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">iPhone 15 — 128GB</div>
+          <div class="product-price">₹74,999</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="mobile" data-delay="80">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1610945264803-c22b62831e9c?w=400&q=75" alt="Samsung Galaxy S24" loading="lazy" />
+          <span class="product-badge">Mobile</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Samsung Galaxy S24</div>
+          <div class="product-price">₹64,999</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="mobile" data-delay="160">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=75" alt="Redmi Note 13" loading="lazy" />
+          <span class="product-badge">Mobile</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Redmi Note 13 — 5G</div>
+          <div class="product-price">₹18,999</div>
+        </div>
+      </div>
+
+      <!-- ── TVs ── -->
+      <div class="product-card reveal" data-cat="tv" data-delay="0">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829e1?w=400&q=75" alt="Sony 55-inch 4K TV" loading="lazy" />
+          <span class="product-badge">TV</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Sony Bravia 55&quot; 4K</div>
+          <div class="product-price">₹89,999</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="tv" data-delay="80">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1619043793527-89958a2f96b5?w=400&q=75" alt="Samsung 43-inch Smart TV" loading="lazy" />
+          <span class="product-badge">TV</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Samsung 43&quot; Smart TV</div>
+          <div class="product-price">₹42,990</div>
+        </div>
+      </div>
+
+      <!-- ── GADGETS ── -->
+      <div class="product-card reveal" data-cat="gadgets" data-delay="0">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=75" alt="Sony WH-1000XM5 Headphones" loading="lazy" />
+          <span class="product-badge">Gadgets</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Sony WH-1000XM5</div>
+          <div class="product-price">₹29,990</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="gadgets" data-delay="80">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=75" alt="Smartwatch" loading="lazy" />
+          <span class="product-badge">Gadgets</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Smart Watch Series 9</div>
+          <div class="product-price">₹14,999</div>
+        </div>
+      </div>
+
+      <!-- ── APPLIANCES ── -->
+      <div class="product-card reveal" data-cat="appliances" data-delay="0">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&q=75" alt="Refrigerator" loading="lazy" />
+          <span class="product-badge">Appliances</span>
+        </div>
+        <div class="product-info">
+          <div class="product-name">Double Door Refrigerator</div>
+          <div class="product-price">₹38,500</div>
+        </div>
+      </div>
+
+    </div><!-- /products-grid -->
+  </div><!-- /container -->
+</section>
+
+
+<!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+<section id="contact">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Visit or <span>Contact</span> Us</h2>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- ── Left: Info + Map ── -->
+      <div class="reveal-left">
+        <h3>Find Us Here</h3>
+
+        <!-- ADDRESS — edit below -->
+        <div class="contact-detail">
+          <div class="c-icon">📍</div>
+          <div>
+            <h4>Address</h4>
+            <p>J J Building, Aberdeen Bazar, Mohanpura,<br>Sri Vijaya Puram, Andaman and Nicobar Islands 744101</p>
+          </div>
+        </div>
+
+        <!-- PHONE — edit below -->
+        <div class="contact-detail">
+          <div class="c-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+919932489530">+91 99324 89530</a>
+          </div>
+        </div>
+
+        <!-- WEBSITE — edit below -->
+        <div class="contact-detail">
+          <div class="c-icon">🌐</div>
+          <div>
+            <h4>Website</h4>
+            <a href="http://allelectronics.online" target="_blank" rel="noopener">allelectronics.online</a>
+          </div>
+        </div>
+
+        <!-- HOURS — edit below -->
+        <div class="contact-detail">
+          <div class="c-icon">🕐</div>
+          <div>
+            <h4>Hours</h4>
+            <p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 5:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <!--
+          To update the map:
+          1. Go to maps.google.com
+          2. Search for your address
+          3. Click Share → Embed a map
+          4. Copy the iframe src URL and replace the src below
+        -->
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.7327773895283!2d92.7272!3d11.6626!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x308872a63dab3e1b%3A0x1df23a37d9e8a4b0!2sAberdeen%20Bazaar%2C%20Port%20Blair%2C%20Andaman%20and%20Nicobar%20Islands!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="All Electronics location map"
+          ></iframe>
+        </div>
+
+      </div><!-- /contact info -->
+
+      <!-- ── Right: Contact Form ── -->
+      <div class="reveal-right">
+        <div class="contact-form">
+          <h3>Send a <span style="color:var(--accent)">Message</span></h3>
+
+          <!--
+            CONTACT FORM
+            This form currently shows a success animation on submit.
+            To make it functional, connect it to a backend or service
+            like Formspree: change action="https://formspree.io/f/YOUR_ID"
+            and remove the JS handler in main.js.
+          -->
+          <form id="contact-form" novalidate>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Ravi Kumar" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="How can we help you?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Send Message ✉️
+            </button>
+
+          </form>
+        </div>
+      </div>
+
+    </div><!-- /contact-grid -->
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="container">
+
+    <div class="footer-inner">
+
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <div class="logo-text">All <span>Electronics</span></div>
+        </a>
+        <p>
+          Your trusted electronics partner in the Andaman & Nicobar Islands.
+          Quality products, honest pricing, exceptional service.
+        </p>
+
+        <!-- Social Links — replace # with real URLs -->
+        <div class="footer-social">
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/all_electronicsani/?hl=en" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <!-- Facebook -->
+          <a href="https://facebook.com/" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook" title="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <!-- Google Maps / Google -->
+          <a href="https://www.google.com/search?q=All+Electronics&stick=H4sIAAAAAAAA_-NgU1I1qDA2sLCwNDVIMk61TDU1MkmxMqgwSzRJTTIzTEo0S0pKS0wzWsTK75iTo-Cak5pcUpSfl5lcDABB0AoqOwAAAA&hl=en-GB&mat=CWbzqHrF_ryPElcB88OiL5zcuf97a6D66C_PYWlfTd3DytxjmEyoO-XwrQJQT-EjEMdaws_Go4tD-EWfcH58k8kIRNkNma9Kj5pTlvDanrgMWujMKAbYHg7YCU-cMSoc2dc&authuser=0" target="_blank" rel="noopener" class="social-btn" aria-label="Google Maps" title="Find us on Google Maps">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>
+          </a>
+          <!-- WhatsApp -->
+          <a href="https://wa.me/919932489530" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp" title="Chat on WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick links column -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact column -->
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul>
+          <li style="color:var(--text-muted);font-size:.87rem;line-height:1.7">J J Building, Aberdeen Bazar,<br>Mohanpura, Sri Vijaya Puram,<br>Andaman &amp; Nicobar 744101</li>
+          <li><a href="tel:+919932489530">📞 99324 89530</a></li>
+          <li><a href="http://allelectronics.online" target="_blank" rel="noopener">🌐 www.allelectronics.online</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /footer-inner -->
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <span>© 2026 All Electronics. All rights reserved.</span>
+      <span>Designed by <a href="https://github.com/RHM-hy" target="_blank" rel="noopener">RHM-hy</a></span>
+    </div>
+
+  </div><!-- /container -->
+</footer>
+
+
+<!-- Back to Top button -->
+<button id="back-top" aria-label="Back to top">↑</button>
+
+<!-- JavaScript -->
+<script src="main.js"></script>
+
+</body>
+</html>
